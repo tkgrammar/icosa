@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./theme/theme.css";
 
 * {
   box-sizing: border-box;
@@ -12,5 +13,8 @@ body,
 }
 
 body {
-  font-family: system-ui, sans-serif;
+  background: var(--icosa-background);
+  color: var(--icosa-text-primary);
+  font-family: var(--icosa-font-body);
+  text-rendering: optimizeLegibility;
 }

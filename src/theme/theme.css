@@ -1,0 +1,93 @@
+:root {
+  --icosa-brand-primary: #2f4159;
+  --icosa-brand-secondary: #516179;
+  --icosa-brand-accent: #b89b5e;
+  --icosa-brand-accent-muted: #6f7f78;
+
+  --icosa-background: #10141b;
+  --icosa-surface: #171d26;
+  --icosa-surface-elevated: #202837;
+  --icosa-surface-hover: #263142;
+
+  --icosa-text-primary: #f4efe4;
+  --icosa-text-secondary: #c7bdab;
+  --icosa-text-muted: #8e9aaa;
+  --icosa-text-inverse: #10141b;
+
+  --icosa-border-default: #344052;
+  --icosa-border-strong: #516179;
+  --icosa-border-accent: #b89b5e;
+
+  --icosa-success: #5f9f7a;
+  --icosa-warning: #d5a84f;
+  --icosa-danger: #c76f64;
+  --icosa-info: #6e9bb8;
+  --icosa-focus: #d7bd7a;
+
+  --icosa-font-heading: Georgia, Cambria, "Times New Roman", serif;
+  --icosa-font-body: Inter, ui-sans-serif, system-ui, sans-serif;
+  --icosa-font-code: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+@theme {
+  --color-brand-primary: var(--icosa-brand-primary);
+  --color-brand-secondary: var(--icosa-brand-secondary);
+  --color-brand-accent: var(--icosa-brand-accent);
+  --color-brand-accent-muted: var(--icosa-brand-accent-muted);
+
+  --color-background: var(--icosa-background);
+  --color-surface: var(--icosa-surface);
+  --color-surface-elevated: var(--icosa-surface-elevated);
+  --color-surface-hover: var(--icosa-surface-hover);
+
+  --color-primary: var(--icosa-text-primary);
+  --color-secondary: var(--icosa-text-secondary);
+  --color-muted: var(--icosa-text-muted);
+  --color-inverse: var(--icosa-text-inverse);
+
+  --color-default: var(--icosa-border-default);
+  --color-strong: var(--icosa-border-strong);
+  --color-accent: var(--icosa-border-accent);
+
+  --color-success: var(--icosa-success);
+  --color-warning: var(--icosa-warning);
+  --color-danger: var(--icosa-danger);
+  --color-info: var(--icosa-info);
+  --color-focus: var(--icosa-focus);
+
+  --font-heading: var(--icosa-font-heading);
+  --font-body: var(--icosa-font-body);
+  --font-code: var(--icosa-font-code);
+
+  --text-caption: 0.875rem;
+  --text-body: 1rem;
+  --text-lead: 1.125rem;
+  --text-title: 1.25rem;
+  --text-heading: 1.5rem;
+  --text-display: 1.875rem;
+  --text-brand: 3.75rem;
+
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 0.75rem;
+  --spacing-lg: 1rem;
+  --spacing-xl: 1.5rem;
+  --spacing-2xl: 2rem;
+  --spacing-page: 2rem;
+  --spacing-section: 2.5rem;
+  --spacing-card: 1.5rem;
+  --spacing-cluster: 1.5rem;
+  --spacing-control-x: 1rem;
+  --spacing-control-y: 0.5rem;
+
+  --radius-control: 0.375rem;
+  --radius-card: 0.5rem;
+  --radius-panel: 0.625rem;
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.24);
+  --shadow-elevated: 0 18px 45px rgb(0 0 0 / 0.28);
+  --shadow-immersive: 0 26px 70px rgb(0 0 0 / 0.42);
+  --shadow-focus: 0 0 0 3px rgb(215 189 122 / 0.36);
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}

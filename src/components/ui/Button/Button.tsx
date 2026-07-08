@@ -7,22 +7,43 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement>,  VariantP
 
 const button = tv({
   base: [
-    'rounded-md',
+    'rounded-control',
     'font-semibold',
     'transition-colors',
     'duration-200',
+    'ease-standard',
     'focus:outline-none',
     'focus:ring-2',
+    'focus:ring-focus',
     'focus:ring-offset-2',
+    'focus:ring-offset-background',
   ],
 
   variants: {
     variant: {
-      primary: 'bg-blue-600 text-white hover:bg-blue-700',
+      primary: [
+        'bg-brand-accent',
+        'text-inverse',
+        'hover:bg-brand-accent-muted',
+      ],
+      secondary: [
+        'border',
+        'border-default',
+        'bg-surface-elevated',
+        'text-primary',
+        'hover:bg-surface-hover',
+      ],
+      ghost: [
+        'text-secondary',
+        'hover:bg-surface-hover',
+        'hover:text-primary',
+      ],
     },
 
     size: {
-      md: 'px-4 py-2 text-base',
+      sm: 'px-md py-xs text-caption',
+      md: 'px-control-x py-control-y text-body',
+      lg: 'px-xl py-md text-lead',
     },
   },
 

@@ -17,7 +17,7 @@ export const Default: Story = {
     title: 'Campaigns',
     action: <Button>New</Button>,
     children: (
-      <div className="rounded-lg border border-dashed p-8">
+      <div className="rounded-card border border-dashed border-default p-card text-secondary">
         Content goes here
       </div>
     ),

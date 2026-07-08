@@ -8,9 +8,11 @@ const meta: Meta<typeof Card> = {
   args: {
     children: (
       <>
-        <h3 className="text-xl font-semibold">The Shattered Crown</h3>
+        <h3 className="text-title font-semibold text-primary">
+          The Shattered Crown
+        </h3>
 
-        <p className="mt-2 text-sm text-gray-400">
+        <p className="mt-sm text-caption text-secondary">
           8 Sessions
         </p>
       </>
@@ -28,11 +30,11 @@ export const LongContent: Story = {
   args: {
     children: (
       <>
-        <h3 className="text-xl font-semibold">
+        <h3 className="text-title font-semibold text-primary">
           Campaign With A Very Long Name
         </h3>
 
-        <p className="mt-2 text-sm text-gray-400">
+        <p className="mt-sm text-caption text-secondary">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit.
           Vestibulum feugiat sapien vitae purus convallis,
           vitae tincidunt lorem viverra.

@@ -1,16 +1,7 @@
 import type { FC, HTMLAttributes, ReactNode } from 'react'
-import { tv, type VariantProps } from 'tailwind-variants'
+import { type VariantProps } from 'tailwind-variants'
+import { cardVariants } from './cardVariants'
 
-const cardVariants = tv({
-  base: [
-    'rounded-lg',
-    'border',
-    'border-gray-700',
-    'bg-gray-900',
-    'p-6',
-    'shadow-sm',
-  ],
-})
 
 interface CardProps
   extends HTMLAttributes<HTMLDivElement>,
@@ -20,12 +11,14 @@ interface CardProps
 
 export const Card: FC<CardProps> = ({
   children,
+  variant,
   className,
   ...props
 }) => {
   return (
     <div
       className={cardVariants({
+        variant,
         className,
       })}
       {...props}

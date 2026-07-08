@@ -11,11 +11,11 @@ export const LoginPage: FC = () => {
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center">
-      <section className="flex flex-col items-center gap-6">
-        <h1 className="text-6xl font-bold">ICOSA</h1>
+    <main className="flex min-h-screen items-center justify-center bg-background text-primary">
+      <section className="flex flex-col items-center gap-cluster">
+        <h1 className="font-heading text-brand font-bold">ICOSA</h1>
 
-        <p className="text-lg text-gray-500">
+        <p className="text-lead text-muted">
           Connected TTRPG Campaign Management
         </p>
 
@@ -23,7 +23,7 @@ export const LoginPage: FC = () => {
           Enter Icosa
         </Button>
 
-        <small className="text-sm text-gray-400">
+        <small className="text-caption text-secondary">
           Version 0.0.1
         </small>
       </section>

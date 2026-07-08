@@ -18,8 +18,8 @@ export const Section: FC<SectionProps> = ({
       className={className}
       {...props}
     >
-      <div className="mb-6 flex items-center justify-between">
-        <h2 className="text-2xl font-semibold">
+      <div className="mb-cluster flex items-center justify-between">
+        <h2 className="font-heading text-heading font-semibold text-primary">
           {title}
         </h2>
 

@@ -1,14 +1,3 @@
-import type { Campaign } from '@/types/Campaign'
+import { universes } from '@/data/universes'
 
-export const campaigns: Campaign[] = [
-  {
-    id: '1',
-    title: 'The Shattered Crown',
-    sessionCount: 8,
-  },
-  {
-    id: '2',
-    title: 'Curse of Strahd',
-    sessionCount: 23,
-  },
-]
+export const campaigns = universes.flatMap((universe) => universe.campaigns)
